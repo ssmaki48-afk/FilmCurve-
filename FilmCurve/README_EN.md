@@ -1,0 +1,22 @@
+![FilmCurve · Let light remember](assets/banner.jpg)
+
+# FilmCurve
+
+[简体中文](README.md) · [Quick start](docs/guide-en.md) · [Film index](docs/films.md) · [Feedback](CONTRIBUTING.md)
+
+FilmCurve is a Windows desktop darkroom for exploring the color and tone of slide film. Compare different interpretations of a single scene using curves digitized from historical technical publications.
+
+**Windows x64 · 0.27.1 development preview**  
+No public installer is available yet. Look for a Windows installer in **Releases** when published. The repository ZIP contains documentation and artwork only.
+
+![Split preview in the English workspace](assets/studio-en.png)
+
+Open a photo, press **Ctrl + M** and select two to four films to compare their base curves. Apply a look, adjust color, add grain or halation, then export a PNG, 16-bit RGB TIFF or color-only LUT.
+
+![Four base curves applied to the same scene](assets/compare.png)
+
+The landscape is AI-generated. These are actual screenshots, not paired film scans. The 37 entries count document editions, including one registered approximation and 36 trial curves. Some share or interpolate data. Publication dates alone do not establish changes in film chemistry. Real-world calibration is ongoing.
+
+### Permission
+
+Free for personal, noncommercial use. Get written permission before commercial use of the software, its presets, LUTs or processed work. Contact [松望舒](mailto:yang3437576748@outlook.com) with the project, client, media, territory and duration. See the [Chinese preview agreement](LICENSE.txt) and [third-party notices](THIRD_PARTY_NOTICES.md). Application source code is private.
