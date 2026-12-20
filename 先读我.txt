@@ -1,0 +1,10 @@
+桌面 GitHub 发布资料
+
+只上传 FilmCurve 文件夹内的内容。也可以把 FilmCurve-GitHub-docs.zip 解压到空目录，再从该目录发布。不要上传整个桌面资料包。
+
+1. 在 GitHub 创建空仓库 FilmCurve。不自动添加 README、开源协议或 .gitignore。
+2. 使用 GitHub Desktop 克隆到新的空文件夹。将 FilmCurve 文件夹内的全部内容复制至克隆目录，包含 .github 和 .gitignore。确认 README.md 在根目录。
+3. 在 Changes 只看到公开文档、模板、示例图片和第三方声明后，提交并推送。启用 Issues，到 New issue 查看两份表单。仓库描述可用“FilmCurve · 基于历史技术资料的反转片模拟与数字暗房 / Windows x64”。
+4. PRIVATE 内是本地候选材料，暂不公开。请先看 PRIVATE/review/README.md。审查通过后，在 Releases 创建测试版本，填写与实际安装程序一致的标签，参考 PRIVATE/RELEASE_NOTES.md，附上复核后的安装包和对应校验文件。发布时更新双语首页的下载说明。
+
+本次没有创建线上仓库或发布 Release。
