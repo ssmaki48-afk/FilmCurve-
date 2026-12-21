@@ -7,12 +7,12 @@
 适用于 Windows x64 测试环境。取得安装程序后先保存工作、关闭旧版。把安装程序和同一版本的 SHA256SUMS.txt 放在一起，在该目录启动 PowerShell，运行
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\FilmCurve-0.27.2-Setup.exe
+Get-FileHash -Algorithm SHA256 .\FilmCurve-0.27.3-Setup.exe
 ```
 
 与校验文件逐位对照，大小写不影响结果。若不一致，请停止安装并重新取得文件。校验只能核对内容是否一致。
 
-运行安装程序并确认安装到当前用户目录。桌面入口会更新，旧版保留。若安装程序提供恢复选项，选择“否”可恢复上一桌面入口。此操作不恢复照片和编辑参数。
+选择安装位置和是否创建桌面快捷方式。从开始菜单打开 FilmCurve。可在 Windows 设置 → 应用 → 已安装的应用中卸载新版，旧版文件和个人预设保留。
 
 ## 一张照片
 

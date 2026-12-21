@@ -2,7 +2,7 @@
 
 [Home](../README_EN.md) · [中文](guide.md)
 
-1. When a Windows build is available, verify its SHA-256 against the matching release checksum. Close any previous version and run the installer. It updates the desktop shortcut for the current account.
+1. When a Windows build is available, verify its SHA-256 against the matching release checksum. Close any previous version and run the installer. Choose the installation folder and optional desktop shortcut. Open FilmCurve from Start. Uninstall via Settings → Apps → Installed apps. Previous builds and personal presets are retained.
 2. Choose 设置 → 语言 / Language → English. Press Ctrl + O to open JPEG, PNG, 16-bit RGB TIFF or a supported NEF, ARW, CR2 or CR3 file. Camera model and compression can affect RAW support. An MPO JPEG opens at its primary frame.
 3. Press Ctrl + M to preview base curves at the current EV. Select Compare, choose two to four stocks, then Side by side. Click a name to apply it.
 4. Hold Space to see the original. Check texture at 100% with Ctrl + 1. Use Ctrl + H for history.
