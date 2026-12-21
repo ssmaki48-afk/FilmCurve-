@@ -1,6 +1,6 @@
 # 反转片目录 · Film index
 
-0.27.3 共 37 条。年份为文献版次。★ 表示已登记的图表近似，其余均为试用。† 表示标记为含共用区间。全部尚待系统性实拍标定。
+0.28.0 共 37 条。年份为文献版次。★ 表示已登记的图表近似，其余均为试用。† 表示标记为含共用区间。全部尚待系统性实拍标定。
 
 Years identify documents. ★ Registered approximation. Other entries are trials. † Shared curve segments.
 

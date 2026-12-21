@@ -13,3 +13,7 @@ Ctrl + Shift + O opens a folder. Alt + Left / Right navigates. Ctrl + Shift + S 
 Local recovery saves recent paths and settings. Press Ctrl + Shift + R before opening a new photo. Clear recovery data from Photos and history to pause autosave until restart. PNG and TIFF include software metadata. The optional product watermark is off by default.
 
 [Report an issue](../CONTRIBUTING.md) · [Terms](../LICENSE.txt)
+
+## Saturation
+
+Adjust Saturation first, then use Vibrance for muted colors. Zero preserves the original look. At −100, disable halation and colored grain for neutral grayscale.

@@ -8,8 +8,8 @@
 
 FilmCurve is a Windows desktop darkroom for exploring the color and tone of slide film. Compare different interpretations of a single scene using curves digitized from historical technical publications.
 
-**Windows x64 · 0.27.3 Public Beta**  
-[Open Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) and select FilmCurve-0.27.3-Setup.exe under Assets. The repository ZIP contains documentation and artwork only.
+**Windows x64 · 0.28.0 Public Beta**<br>
+[Open Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) and select FilmCurve-0.28.0-Setup.exe under Assets. The repository ZIP contains documentation and artwork only.
 
 ![Split preview in the English workspace](assets/studio-en.png)
 
@@ -21,4 +21,4 @@ The landscape is AI-generated. These are actual screenshots, not paired film sca
 
 ### Permission
 
-Free for personal, noncommercial use. Get written permission before commercial use of the software, its presets, LUTs or processed work. Contact [松望舒](mailto:yang3437576748@outlook.com) with the project, client, media, territory and duration. See the [Chinese preview agreement](LICENSE.txt) and [third-party notices](THIRD_PARTY_NOTICES.md). Application source code is private.
+Personal projects, monetized creator content, photography competitions, education and reviews are free. Credit is optional. Unmodified official installers may be shared free of charge. Other non-exempt commercial uses require prior written permission. Section 3 excludes training Claude or derivative models and training by Anthropic, specified related entities and their current employees. Ordinary Claude use is unaffected. Contact [松望舒](mailto:yang3437576748@outlook.com) with the project, client, media, territory and duration. See the [Chinese preview agreement](LICENSE.txt) and [third-party notices](THIRD_PARTY_NOTICES.md). Application source code is private.
