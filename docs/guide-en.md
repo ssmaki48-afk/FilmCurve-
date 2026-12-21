@@ -20,6 +20,6 @@ Adjust Saturation first, then use Vibrance for muted colors. Zero preserves the 
 
 ## NEF reference and selection
 
-Try camera WB with optional tone and saturation matching. The embedded JPEG provides statistics only. FilmCurve keeps 16-bit RAW data and switches the default example to Neutral. Selected films remain active. Disable matching if no reference is available. Z8 high-efficiency NEF defringing is optional.
+Choose Settings → RAW development preferences, then reopen the photo. Batch jobs use the same preferences. Automatic mode prefers as-shot WB with a daylight fallback. Suitable NEF color previews guide tone and saturation without replacing 16-bit RAW pixels. Only the dedicated Z8 decoder applies defringing. Standard mode uses daylight WB without either correction. Custom mode lets you choose each option and reports unavailable requested WB or NEF references.
 
 Press Y for linked views, F11 for full screen and Esc to return. Customize shortcuts and panels in View. Ctrl + Shift + I imports multiple files. Ctrl-click or Shift-click within a filmstrip page to sync or export with the current settings.
