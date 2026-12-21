@@ -21,3 +21,5 @@ profiles/
 Thumbs.db
 .DS_Store
 先读我.txt
+
+!skill/filmcurve-retouch/scripts/retouch.py
