@@ -7,7 +7,7 @@
 适用于 Windows x64 测试环境。取得安装程序后先保存工作、关闭旧版。把安装程序和同一版本的 SHA256SUMS.txt 放在一起，在该目录启动 PowerShell，运行
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\FilmCurve-0.27.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\FilmCurve-0.27.2-Setup.exe
 ```
 
 与校验文件逐位对照，大小写不影响结果。若不一致，请停止安装并重新取得文件。校验只能核对内容是否一致。

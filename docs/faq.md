@@ -1,7 +1,7 @@
 # 常见问题
 
 **下载仓库 ZIP 后为什么找不到程序？**  
-仓库只放介绍和文档。Windows 安装程序将单独作为 Releases 附件提供，当前未公开。
+仓库只放介绍和文档。Windows 安装程序在 [Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) 的 Assets 下提供，选择 Setup.exe。
 
 **37 个条目都是真实复刻吗？**  
 这些是历史资料版本。图表近似、插值、显影和扫描差异都会影响效果。现阶段尚无代表全部型号的实拍误差结论。
