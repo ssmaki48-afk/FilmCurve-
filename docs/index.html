@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FilmCurve · 让光，记住曾经的色彩</title>
+<link rel="icon" href="site/logo.svg">
+<style>
+:root{color-scheme:dark;--bg:#101112;--label:#f7f4ee;--label-2:#b5b5b6;--accent:#f8bb84;--panel:#212326;--line:#47494d;--inv:#161616}
+@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#faf8f4;--label:#17191d;--label-2:#50545b;--accent:#944012;--panel:#ebe8e2;--line:#b7b4ae;--inv:#fff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--label);font:1rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}main,header,footer{width:91%;max-width:1510px;margin:auto}
+header,nav,.brand,.actions,.bar,footer,.choice{display:flex;align-items:center;gap:24px}header,footer,.bar{justify-content:space-between}
+header{height:84px;border-bottom:1px solid var(--line)}a,button{color:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;font:inherit;cursor:pointer;background:none;border:0;padding:0}
+.brand{font-size:1.45rem;font-weight:650;letter-spacing:-.05em;gap:10px}nav{font-size:.94rem;gap:32px}
+a:hover,button:hover,summary:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{display:grid;grid-template-columns:36% 64%;align-items:center;padding:6vh 0 7vh}
+small,.mono{font:500 .84rem/1.65 Consolas,monospace;letter-spacing:.09em;color:var(--accent)}
+h1,h2,p{margin:0}h1{font-weight:620;font-size:clamp(2rem,4.08vw,4.25rem);letter-spacing:-.055em;line-height:1.26;margin:26px 0}h2{font-size:clamp(1.9rem,3vw,3rem);line-height:1.28;letter-spacing:-.04em;margin:12px 0 18px}
+p{color:var(--label-2);max-width:42em;line-height:1.9}.intro{padding-right:9%}.intro p{max-width:21em}.actions{margin:32px 0 16px;flex-wrap:wrap;gap:18px}
+.cta,button.cta:hover{background:var(--label);color:var(--bg);border-radius:28px;padding:0 22px;min-height:50px;font-weight:600}
+.short{color:var(--label-2);font-size:.85rem}
+figure{margin:0;min-width:0}.stage{position:relative;aspect-ratio:1.55;overflow:hidden;isolation:isolate;background:#17191d;border-radius:16px;--pos:44%}
+.stage img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+#after{clip-path:inset(0 0 0 var(--pos))}.stage input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3;touch-action:pan-y}
+.stage:focus-within{outline:3px solid var(--accent);outline-offset:4px}
+.line{position:absolute;left:var(--pos);width:2px;background:white;top:0;bottom:0;transform:translateX(-1px)}
+.line b{position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#fff;color:#121212;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;box-shadow:0 3px 18px #0005;font-size:1.4rem}
+.flag{position:absolute;top:16px;background:#121212;color:white;padding:4px 13px;border-radius:7px;font-size:.83rem;left:16px}
+#effect{left:auto;right:16px}.choice{border-radius:14px;gap:4px;padding:4px;background:var(--panel);margin-top:14px}
+.choice button{flex:1;font-size:clamp(.86rem,1.12vw,1.12rem);border-radius:11px;padding:4px;line-height:1.35}
+[aria-pressed=true],[aria-pressed=true]:hover{color:var(--bg);background:var(--label)}
+figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}
+section+section,footer{border-top:1px solid var(--line);padding:64px 0}
+details{border-top:1px solid var(--line)}summary{font-size:1.25rem;cursor:pointer;padding:20px 0;font-weight:600}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{border-top:1px solid var(--line);padding:12px 6px;overflow-wrap:anywhere}th{color:var(--label-2)}.content{margin-bottom:30px}
+.work{display:grid;grid-template-columns:56% 1fr;gap:6%;align-items:center}.work img{width:100%;border-radius:13px}.work a,footer a,.mail{color:var(--accent)}
+footer{padding:30px 0;flex-wrap:wrap;font-size:.92rem}
+dialog{background:var(--bg);border:1px solid var(--line);padding:10px 18px 18px;border-radius:18px;width:min(1050px,96vw)}dialog::backdrop{background:#000c}video{width:100%;max-height:72vh;display:block}#close{width:48px;font-size:1.6rem}
+@media(max-width:920px){.hero,.work{display:flex;flex-direction:column;gap:28px;align-items:stretch}.hero{padding:34px 0}.intro{padding:0}.intro p{max-width:none}h1{font-size:clamp(2.35rem,7.7vw,4rem);margin:15px 0}.actions{margin:19px 0 10px}header{height:68px}nav{gap:16px}.work img{order:2}section+section{padding:40px 0}}
+@media(max-width:580px){.brand{font-size:1.15rem}.brand img{width:31px}nav{gap:12px;font-size:.9rem}nav a:nth-child(2){display:none}.stage{aspect-ratio:1.12}.choice button{font-size:.82rem}.bar{align-items:start;flex-direction:column;gap:6px}dialog .bar{flex-direction:row;align-items:center}.flag{font-size:.77rem;top:10px;left:10px}#effect{right:10px}.line b{width:38px;height:38px}table{font-size:.83rem}td{padding:10px 3px}.actions{gap:12px}.cta{padding:0 16px}footer{gap:10px}.mail{overflow-wrap:anywhere}}
+</style>
+<header><a class="brand" href="#top"><img src="site/logo.svg" width="38" alt="">FilmCurve</a><nav><a href="#library">胶片库</a><a href="#studio">工作台</a><a href="#license">商业授权</a></nav></header>
+<main id="top">
+<section class="hero">
+<div class="intro"><small>FILMCURVE　 /　 0.27.1</small><h1>让光，记住<br>曾经的色彩。</h1>
+<p>把胶片厂商的感光曲线带进数码暗房。用同一张演示图，看看三款反转片如何改变明暗和色彩。</p>
+<div class="actions"><a class="cta" id="download" href="https://github.com/ssmaki48-afk/FilmCurve-/releases">查看发布进度 ↗</a><a href="#library">浏览胶片库 ↓</a></div>
+<span class="short" id="version">Windows x64 · 开发预览</span><div class="short"><a href="https://github.com/ssmaki48-afk/FilmCurve-">GitHub ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/blob/main/docs/guide.md">使用手册 ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/issues">反馈问题 ↗</a></div></div>
+<figure><div class="stage" id="stage"><img src="site/Alpine.jpg" alt="湖边雪山与木屋"><img id="after" src="site/kodachrome64.jpg" alt="胶片模拟效果"><div class="line"><b>↔</b></div><span class="flag" id="original">输入照片</span><span class="flag" id="effect">Kodachrome 64</span><input id="split" type="range" aria-label="输入照片占比" min="0" max="100" value="44"></div>
+<div class="choice" aria-label="胶片选择"><button aria-pressed="true" data-src="kodachrome64">Kodachrome 64</button><button aria-pressed="false" data-src="provia400x">Provia 400X</button><button aria-pressed="false" data-src="rsxii100">RSX II 100</button></div>
+<figcaption class="short"><span>左右拖动分界线，或用方向键对比</span><span>AI 生成输入 · FilmCurve 实际模拟输出</span></figcaption></figure></section>
+<section id="library"><small>01　 /　 FILM LIBRARY</small><h2>三大品牌，37 个资料版本。</h2><p class="content">展开品牌查看型号和资料年份。同一型号可能收录多个年份，年份指技术资料的版本。当前效果来自图表近似，尚待同场景实拍验证。</p><div id="list"></div></section>
+<section class="work" id="studio"><img loading="lazy" src="site/studio.png" alt="FilmCurve 0.27.1 调色工作台"><div><small>02　 /　 WORKBENCH</small><h2>从照片到曲线</h2><p>在本地导入照片，切换胶片，放大看颗粒，调整中灰和高光。可以批量处理，也能导出 16 位 TIFF 和 33³ LUT。</p><p style="margin-top:18px">0.27.1 支持索尼 MPO 格式 JPG 主图。使用实拍配对诊断，把胶片扫描与数码照片放在一起，找出需要复核的明暗和色彩差异。</p><a href="#license">使用与授权 ↓</a></div></section>
+<section id="license"><small>03　 /　 LICENSE</small><h2>个人非商业使用免费。</h2><p>使用 FilmCurve 或其导出的 LUT、预设制作的作品，如需商用，请在商业使用前申请并取得书面授权。个人作品后来转为商用也须提前获批。请在邮件中写明申请人、联系方式、作品、商业用途、发布渠道、期限和地域。</p><div class="actions"><a class="cta" href="mailto:yang3437576748@outlook.com?subject=FilmCurve%20商业授权申请">申请商业授权 ↗</a><a href="site/LICENSE.txt">阅读许可预览稿</a></div><span class="short">yang3437576748@outlook.com　·　发送申请不代表已获授权</span></section>
+</main><footer><span>© 2026 松望舒　 /　 FilmCurve</span><a href="#top">返回顶部 ↑</a></footer>
+
+<script>
+const $=id=>document.getElementById(id),rows=[["柯达", "Kodachrome 64", "2009", "64", "K64（PKR）"], ["富士", "Provia 400X", "2006", "400", "RXP"], ["柯达", "Ektachrome E200", "2005", "200", "E200"], ["柯达", "Ektachrome 64T", "2007", "64", "EPY"], ["柯达", "Ektachrome 100D", "2026", "100", "5294/7294"], ["爱克发", "RSX II 50", "2004", "50", "Agfachrome RSX II 50"], ["爱克发", "RSX II 100", "2004", "100", "Agfachrome RSX II 100"], ["爱克发", "RSX II 200", "2004", "200", "Agfachrome RSX II 200"], ["柯达", "Ektachrome E100", "2018", "100", "E100"], ["柯达", "Ektachrome E100VS", "2005", "100", "E100VS"], ["富士", "Provia 100", "1996", "100", "RDP II"], ["富士", "Velvia", "1997", "50", "RVP"], ["柯达", "Ektachrome E100S", "2000", "100", "E100S"], ["柯达", "Ektachrome E100SW", "2000", "100", "E100SW"], ["柯达", "Ektachrome E100G", "2003", "100", "E100G"], ["柯达", "Ektachrome E100GX", "2003", "100", "E100GX"], ["柯达", "Ektachrome E100G", "2009", "100", "E100G"], ["柯达", "Ektachrome E100GX", "2009", "100", "E100GX"], ["柯达", "Kodachrome 25", "1996", "25", "K25"], ["柯达", "Kodachrome 25", "2009", "25", "K25"], ["柯达", "Kodachrome 200", "1996", "200", "K200"], ["柯达", "Kodachrome 200", "2009", "200", "K200"], ["富士", "Velvia", "2005", "50", "RVP"], ["富士", "Velvia 100", "2005", "100", "RVP100"], ["富士", "Velvia 100F", "2005", "100", "RVP100F"], ["富士", "Provia 100F", "2005", "100", "RDPIII"], ["富士", "Astia 100F", "2005", "100", "RAP100F"], ["富士", "Provia 400F", "2005", "400", "RHPIII"], ["富士", "64 T Type II", "2005", "64", "RTPII"], ["富士", "Sensia 100", "2005", "100", "RA"], ["富士", "Sensia 200", "2005", "200", "RM"], ["富士", "Sensia 400", "2005", "400", "RH"], ["柯达", "Kodachrome 64", "1996", "64", "K64（PKR）"], ["富士", "Provia 100F", "2000", "100", "RDP III"], ["富士", "Velvia 100F", "2003", "100", "RVP 100F"], ["富士", "Velvia 50", "2007", "50", "RVP 50"], ["富士", "Velvia 100", "2005", "100", "RVP 100"]];
+$('split').oninput=()=>{const v=+$('split').value;$('stage').style.setProperty('--pos',v+'%');$('original').hidden=v<26;$('effect').hidden=v>58;$('split').setAttribute('aria-valuetext','输入照片 '+v+'%')};
+document.querySelectorAll('.choice button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.choice button').forEach(c=>c.setAttribute('aria-pressed',String(b===c)));$('after').src='site/'+b.dataset.src+'.jpg';$('effect').textContent=b.textContent;$('after').alt=b.textContent+' 模拟效果';if(+$('split').value>85)$('split').value=44;$('split').oninput()});
+
+for(const brand of ['富士','柯达','爱克发']){
+ const set=rows.filter(r=>r[0]===brand).sort((a,b)=>a[1].localeCompare(b[1],'en',{numeric:true})||String(a[2]).localeCompare(String(b[2])));
+ const d=document.createElement('details');d.innerHTML='<summary>'+brand+'　'+set.length+'</summary><table><thead><tr><th>型号</th><th>资料年</th><th>ISO</th><th>代号</th></tr></thead><tbody></tbody></table>';
+ for(const row of set){const tr=d.querySelector('tbody').insertRow();for(const val of row.slice(1))tr.insertCell().textContent=val}
+ $('list').append(d)
+}
+const repo='https://github.com/ssmaki48-afk/FilmCurve-';
+async function setupDownload(){
+  const status=$('version'), button=$('download');
+  try {
+    const res=await fetch('https://api.github.com/repos/ssmaki48-afk/FilmCurve-/releases?per_page=20',{signal:AbortSignal.timeout(7000)});
+    if(!res.ok) throw Error();
+    const list=await res.json();
+    for(const release of list){
+      if(release.draft || !/^v\d+\.\d+\.\d+$/.test(release.tag_name))continue;
+      const version=release.tag_name.slice(1);
+      const name='FilmCurve-'+version+'-Setup.exe';
+      const asset=release.assets.find(a=>a.name===name && a.state==='uploaded' && a.size>0);
+      if(!asset)continue;
+      button.href=repo+'/releases/download/'+release.tag_name+'/'+name;
+      button.textContent='下载 Windows 版 ↓';
+      status.textContent='Windows x64 · '+version+(release.prerelease?' 测试版':'')+' · '+(asset.size/1048576).toFixed(1)+' MB　';
+      const more=document.createElement('a');
+      more.href=repo+'/releases/tag/'+release.tag_name;
+      more.textContent='版本说明与校验 ↗';
+      status.append(more);
+      return;
+    }
+    status.textContent='Windows x64 · 暂未开放下载';
+  } catch {
+    button.textContent='前往 GitHub Releases ↗';
+    status.textContent='请在发布页查看 Windows x64 安装包';
+  }
+}
+setupDownload();
+</script></html>

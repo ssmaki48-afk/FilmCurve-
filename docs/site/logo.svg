@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="FilmCurve 暗房曲线徽">
+  <!-- 外框：深炭灰圆角反转片片夹底，留出边缘描边以适配浅/深色背景 -->
+  <rect x="24" y="24" width="976" height="976" rx="200" fill="#1C1F24" stroke="#353B45" stroke-width="24"/>
+
+  <!-- 左侧 3 枚极简片孔（安全边距 12% 内） -->
+  <g fill="#9AA1AB">
+    <rect x="128" y="208" width="80" height="128" rx="24"/>
+    <rect x="128" y="448" width="80" height="128" rx="24"/>
+    <rect x="128" y="688" width="80" height="128" rx="24"/>
+  </g>
+
+  <!-- 暗房坐标细网格（低透明度不抢曲线） -->
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="24" stroke-linecap="round">
+    <line x1="296" y1="256" x2="880" y2="256"/>
+    <line x1="296" y1="512" x2="880" y2="512"/>
+    <line x1="296" y1="768" x2="880" y2="768"/>
+    <line x1="464" y1="192" x2="464" y2="832"/>
+    <line x1="688" y1="192" x2="688" y2="832"/>
+  </g>
+
+  <!-- 反转片 R/G/B 下降 S 型密度曲线（左上高密度 -> 右下低密度） -->
+  <g fill="none" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 296 272 C 440 272 504 720 848 768" stroke="#4C82D8"/>
+    <path d="M 296 236 C 472 236 536 736 864 792" stroke="#4EA874"/>
+    <path d="M 296 200 C 504 200 568 752 880 816" stroke="#E05A4F"/>
+  </g>
+</svg>

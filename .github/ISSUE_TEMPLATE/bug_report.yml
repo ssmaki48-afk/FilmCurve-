@@ -1,0 +1,42 @@
+name: 问题反馈 / Bug report
+description: 记录打开、预览、导出或安装异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传原片、密钥或个人路径。Remove private data before posting.
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本和 Windows 版本 / Versions
+      placeholder: FilmCurve 0.27.1, Windows 11 x64
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题环节 / Area
+      options:
+        - 安装或更新 / Installation
+        - 打开文件 / Import
+        - 工作台或预览 / Preview
+        - 导出 / Export
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: camera
+    attributes:
+      label: 机型、格式与压缩方式 / Camera and format
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期、实际结果和报错原文 / Expected, actual and errors
+    validations:
+      required: true

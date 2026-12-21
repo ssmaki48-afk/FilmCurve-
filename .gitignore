@@ -1,0 +1,23 @@
+# Public documentation only
+*.exe
+*.dll
+*.zip
+*.npz
+*.py
+*.pyc
+*.env
+.env*
+*.csv
+!docs/capture_log_template.csv
+*.arw
+*.nef
+*.cr2
+*.cr3
+*.pdf
+PRIVATE/
+drafts/
+profiles/
+.venv/
+Thumbs.db
+.DS_Store
+先读我.txt

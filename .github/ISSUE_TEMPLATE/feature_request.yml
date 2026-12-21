@@ -1,0 +1,21 @@
+name: 功能建议 / Feature request
+description: 推荐新胶片或改进摄影工作流
+title: "[Feature] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 想解决的问题 / What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的操作或效果 / Proposed behavior
+    validations:
+      required: true
+  - type: input
+    id: film
+    attributes:
+      label: 胶片型号、资料年份或公开出处 / Film and references
+      description: 请提供公开链接，勿上传未经许可的文档或照片。
