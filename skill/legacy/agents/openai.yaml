@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legacy · 传承"
+  short_description: "为接手项目的人整理真实入口、关键决策、复测证据和未解决风险"
+  default_prompt: "用 $legacy 从零接手当前项目，核验入口与测试，指出交接缺口。"

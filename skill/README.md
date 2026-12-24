@@ -1,4 +1,29 @@
-# FilmCurve 智能暗房 · AI Skill
+# FilmCurve · AI Skills
+
+**CoBuild — Build together. Legacy — Let it live beyond us.**
+
+共同创造，让它比我们走得更远。
+
+| Skill | 用途 | 示例请求 |
+| --- | --- | --- |
+| [CoBuild · 共筑](cobuild/SKILL.md) | 协作开发、技术验证和版本规划 | $cobuild 根据公测反馈设计一个可复现的性能实验。 |
+| [Legacy · 传承](legacy/SKILL.md) | 项目交接、历史决策与复测 | $legacy 核对这个项目的接手指南，列出尚未验证的步骤。 |
+| [FilmCurve · 智能暗房](filmcurve-retouch/SKILL.md) | 摄影建议与本地调色 | $filmcurve-retouch 给我两套调色建议。 |
+
+## 安装与使用
+
+下载仓库后，把需要的子目录完整复制到 ~/.codex/skills/，例如 ~/.codex/skills/cobuild/SKILL.md。新建会话，用表中的名称调用。共筑和传承可以单独使用，适用于其他项目，无需 FilmCurve 引擎。
+
+- [共筑决策与实验卡](cobuild/references/cards.md) 可用于记录实验依据与验收标准。
+- [传承交接模板](legacy/references/handoff.md) 可作为项目根目录的 HANDOFF.md。在仓库根目录运行以下命令检查六个中文章节和简单本地文件链接。需要 Python 3.9+，请替换项目路径。检查通过不代表构建或独立交接成功。
+
+~~~sh
+python -B skill/legacy/scripts/check.py "/path/to/project"
+~~~
+
+**English** — Copy each desired skill folder into ~/.codex/skills/ and start a new session. Use $cobuild for collaborative development and $legacy for project handoffs. Both work independently of FilmCurve. The optional Python checker expects the Chinese headings in the linked template.
+
+## FilmCurve 智能暗房
 
 [查看 Skill](filmcurve-retouch/SKILL.md) · [工具与参数](filmcurve-retouch/references/tools.md)
 

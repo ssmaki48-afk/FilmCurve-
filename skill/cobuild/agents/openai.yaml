@@ -1,0 +1,4 @@
+interface:
+  display_name: "CoBuild · 共筑"
+  short_description: "从创作者的真实目标出发，协作研究、验证并交付可用的软件版本"
+  default_prompt: "用 $cobuild 核对当前项目目标与证据，选取并验证一个已获授权的改进。"
