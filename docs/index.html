@@ -39,10 +39,10 @@ dialog{background:var(--bg);border:1px solid var(--line);padding:10px 18px 18px;
 <header><a class="brand" href="#top"><img src="site/logo.svg" width="38" alt="">FilmCurve</a><nav><a href="#library">胶片库</a><a href="#studio">工作台</a><a href="#license">商业授权</a></nav></header>
 <main id="top">
 <section class="hero">
-<div class="intro"><small>FILMCURVE　 /　 0.29.3 PUBLIC BETA</small><h1>让光，记住<br>曾经的色彩。</h1>
+<div class="intro"><small>FILMCURVE　 /　 0.40.0 PUBLIC BETA</small><h1>让光，记住<br>曾经的色彩。</h1>
 <p>把胶片厂商的感光曲线带进数码暗房。用同一张演示图，看看三款反转片如何改变明暗和色彩。</p>
-<div class="actions"><a class="cta" id="download" href="https://github.com/ssmaki48-afk/FilmCurve-/releases">查看发布进度 ↗</a><a href="#library">浏览胶片库 ↓</a></div>
-<span class="short" id="version">Windows x64 · 开发预览</span><div class="short"><a href="https://github.com/ssmaki48-afk/FilmCurve-">GitHub ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/blob/main/docs/guide.md">使用手册 ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/issues">反馈问题 ↗</a></div></div>
+<div class="actions"><a class="cta" id="download" href="https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip">下载 Windows 免安装版 ↓</a><a href="#library">浏览胶片库 ↓</a></div>
+<span class="short" id="version">Windows x64 · 0.40.0 公测 · 解压后运行 FilmCurve.exe　<a href="https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0">版本说明与校验 ↗</a></span><div class="short"><a href="https://github.com/ssmaki48-afk/FilmCurve-">GitHub ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/blob/main/docs/guide.md">使用手册 ↗</a>　<a href="https://github.com/ssmaki48-afk/FilmCurve-/issues">反馈问题 ↗</a></div></div>
 <figure><div class="stage" id="stage"><img src="site/Alpine.jpg" alt="湖边雪山与木屋"><img id="after" src="site/kodachrome64.jpg" alt="胶片模拟效果"><div class="line"><b>↔</b></div><span class="flag" id="original">输入照片</span><span class="flag" id="effect">Kodachrome 64</span><input id="split" type="range" aria-label="输入照片占比" min="0" max="100" value="44"></div>
 <div class="choice" aria-label="胶片选择"><button aria-pressed="true" data-src="kodachrome64">Kodachrome 64</button><button aria-pressed="false" data-src="provia400x">Provia 400X</button><button aria-pressed="false" data-src="rsxii100">RSX II 100</button></div>
 <figcaption class="short"><span>左右拖动分界线，或用方向键对比</span><span>AI 生成输入 · FilmCurve 实际模拟输出</span></figcaption></figure></section>
@@ -62,33 +62,4 @@ for(const brand of ['富士','柯达','爱克发']){
  for(const row of set){const tr=d.querySelector('tbody').insertRow();for(const val of row.slice(1))tr.insertCell().textContent=val}
  $('list').append(d)
 }
-const repo='https://github.com/ssmaki48-afk/FilmCurve-';
-async function setupDownload(){
-  const status=$('version'), button=$('download');
-  try {
-    const res=await fetch('https://api.github.com/repos/ssmaki48-afk/FilmCurve-/releases?per_page=20',{signal:AbortSignal.timeout(7000)});
-    if(!res.ok) throw Error();
-    const list=await res.json();
-    for(const release of list){
-      if(release.draft || !/^v\d+\.\d+\.\d+$/.test(release.tag_name))continue;
-      const version=release.tag_name.slice(1);
-      const name='FilmCurve-'+version+'-Setup.exe';
-      const asset=release.assets.find(a=>a.name===name && a.state==='uploaded' && a.size>0);
-      if(!asset)continue;
-      button.href=repo+'/releases/download/'+release.tag_name+'/'+name;
-      button.textContent='下载 Windows 版 ↓';
-      status.textContent='Windows x64 · '+version+(release.prerelease?' 测试版':'')+' · '+(asset.size/1048576).toFixed(1)+' MB　';
-      const more=document.createElement('a');
-      more.href=repo+'/releases/tag/'+release.tag_name;
-      more.textContent='版本说明与校验 ↗';
-      status.append(more);
-      return;
-    }
-    status.textContent='Windows x64 · 暂未开放下载';
-  } catch {
-    button.textContent='前往 GitHub Releases ↗';
-    status.textContent='请在发布页查看 Windows x64 安装包';
-  }
-}
-setupDownload();
 </script></html>

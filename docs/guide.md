@@ -2,17 +2,19 @@
 
 [返回首页](../README.md) · [English](guide-en.md)
 
-## 安装和更新
+## 下载与更新
 
-适用于 Windows x64 测试环境。取得安装程序后先保存工作、关闭旧版。把安装程序和同一版本的 SHA256SUMS.txt 放在一起，在该目录启动 PowerShell，运行
+下载 [Windows x64 免安装包](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip) 和[同版 SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)。在下载目录用 PowerShell 核对校验值，若不一致请重新下载。
 
-```powershell
-Get-FileHash -Algorithm SHA256 .\FilmCurve-0.29.3-Setup.exe
-```
+    Get-FileHash -Algorithm SHA256 .\FilmCurve-0.40.0-Windows-x64.zip
 
-与校验文件逐位对照，大小写不影响结果。若不一致，请停止安装并重新取得文件。校验只能核对内容是否一致。
+关闭旧版，完整解压到新文件夹，双击 FilmCurve.exe，保留同目录的 _internal。请先导出重要作品，避免用旧版恢复新记录。
 
-选择安装位置和是否创建桌面快捷方式。从开始菜单打开 FilmCurve。可在 Windows 设置 → 应用 → 已安装的应用中卸载新版，旧版文件和个人预设保留。
+## 快速选片
+
+多选导入后打开「照片与历史 → 接触印样」。勾选「评分后下一张」，按 1 至 5 评分，0 清除。单张评分自动前进，多选时可整组打分或设置色标。Ctrl+Z 撤销标记，Ctrl+Y 重做，历史仅在当前窗口有效。
+
+「导出本页所选」只处理当前页选中的照片。「导出筛选结果」处理所有页符合条件的照片。局部调色和裁切会随最近胶卷恢复，通用预设不包含它们。裁切后可用 RGB 曲线取样，悬停查看影响范围。
 
 ## 一张照片
 

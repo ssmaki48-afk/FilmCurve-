@@ -10,8 +10,9 @@
 
 我是松望舒。我把历史反转片技术资料里的感光曲线做成了一间 Windows 数字暗房。打开同一张照片，切换不同年代的胶片资料，看看天空的蓝、树影的层次和夕阳下的红会如何变化。
 
-> **0.29.3 · Windows x64 公测**　[进入 Releases 下载](https://github.com/ssmaki48-afk/FilmCurve-/releases)<br>
-> 展开 Assets，选择 FilmCurve-0.29.3-Setup.exe。仓库 ZIP 只含文档和展示素材。
+**[下载 FilmCurve 0.40.0 · Windows x64 免安装公测版](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip)**　[版本说明与校验](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)
+
+完整解压到新文件夹，保留 _internal，双击 FilmCurve.exe。打开「接触印样」，勾选「评分后下一张」即可连续选片。仓库的 Source code 压缩包不含程序。
 
 ![工作台中原图与 Kodachrome 64 模拟的分割对照](assets/studio.png)
 

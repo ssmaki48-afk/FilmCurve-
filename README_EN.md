@@ -8,8 +8,9 @@
 
 FilmCurve is a Windows desktop darkroom for exploring the color and tone of slide film. Compare different interpretations of a single scene using curves digitized from historical technical publications.
 
-**Windows x64 · 0.29.3 Public Beta**<br>
-[Open Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) and select FilmCurve-0.29.3-Setup.exe under Assets. The repository ZIP contains documentation and artwork only.
+**[Download 0.40.0 · Windows x64 portable beta](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)
+
+Extract the entire ZIP into a new folder. Keep _internal beside FilmCurve.exe and run the executable. In Contact sheet, enable Advance after rating for faster culling. The repository archive does not contain the app.
 
 ![Split preview in the English workspace](assets/studio-en.png)
 
