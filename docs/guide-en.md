@@ -2,6 +2,8 @@
 
 [Home](../README_EN.md) · [中文](guide.md)
 
+Download [Folder Setup for Windows x64](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-FolderSetup.exe). Click 浏览… to choose the parent folder. Setup creates an empty FilmCurve folder or uses an existing empty FilmCurve folder. The desktop shortcut is optional. Run FilmCurve.exe to start. Close the app and run FilmCurve-Uninstall.exe from that folder to remove it. This build does not register in Windows Installed apps.
+
 1. [Download the portable ZIP](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip) and compare its SHA-256 with [SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0). Extract the entire ZIP to a new folder and run FilmCurve.exe. Keep _internal beside it. Export important edits before switching versions.
 2. Choose 设置 → 语言 / Language → English. Press Ctrl + O to open JPEG, PNG, 16-bit RGB TIFF or a supported NEF, ARW, CR2 or CR3 file. Camera model and compression can affect RAW support. An MPO JPEG opens at its primary frame.
 3. Press Ctrl + M to preview base curves at the current EV. Select Compare, choose two to four stocks, then Side by side. Click a name to apply it.

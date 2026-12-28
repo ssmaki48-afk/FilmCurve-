@@ -4,7 +4,11 @@
 
 ## 下载与更新
 
-下载 [Windows x64 免安装包](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip) 和[同版 SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)。在下载目录用 PowerShell 核对校验值，若不一致请重新下载。
+下载 [目录安装版 EXE](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-FolderSetup.exe)，双击后点「浏览…」选择父目录。例如选择 D:\摄影工具，会安装到 D:\摄影工具\FilmCurve。已有同名目录须为空。可选创建桌面快捷方式，也可直接运行安装目录下的 FilmCurve.exe。关闭程序后运行 FilmCurve-Uninstall.exe 卸载。此版不在 Windows「已安装的应用」中登记。
+
+校验 EXE 时，用 Get-FileHash 核对同名 .sha256 文件。
+
+也可下载 [Windows x64 免安装包](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip) 和[同版 SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)。在下载目录用 PowerShell 核对校验值，若不一致请重新下载。
 
     Get-FileHash -Algorithm SHA256 .\FilmCurve-0.40.0-Windows-x64.zip
 

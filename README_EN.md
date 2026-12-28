@@ -8,6 +8,8 @@
 
 FilmCurve is a Windows desktop darkroom for exploring the color and tone of slide film. Compare different interpretations of a single scene using curves digitized from historical technical publications.
 
+Download [Folder Setup for Windows x64](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-FolderSetup.exe). Click 浏览… to choose the parent folder. Setup creates an empty FilmCurve folder or uses an existing empty FilmCurve folder. The desktop shortcut is optional. Run FilmCurve.exe to start. Close the app and run FilmCurve-Uninstall.exe from that folder to remove it. This build does not register in Windows Installed apps.
+
 **[Download 0.40.0 · Windows x64 portable beta](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)
 
 Extract the entire ZIP into a new folder. Keep _internal beside FilmCurve.exe and run the executable. In Contact sheet, enable Advance after rating for faster culling. The repository archive does not contain the app.
