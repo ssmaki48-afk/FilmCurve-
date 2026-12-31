@@ -10,13 +10,15 @@
 
 我是松望舒。我把历史反转片技术资料里的感光曲线做成了一间 Windows 数字暗房。打开同一张照片，切换不同年代的胶片资料，看看天空的蓝、树影的层次和夕阳下的红会如何变化。
 
-下载 [目录安装版 EXE](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-FolderSetup.exe)，双击后点「浏览…」选择父目录。例如选择 D:\摄影工具，会安装到 D:\摄影工具\FilmCurve。已有同名目录须为空。可选创建桌面快捷方式，也可直接运行安装目录下的 FilmCurve.exe。关闭程序后运行 FilmCurve-Uninstall.exe 卸载。此版不在 Windows「已安装的应用」中登记。
+下载 [目录安装版 EXE](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.72.0/FilmCurve-0.72.0-FolderSetup.exe)，双击后点「浏览…」选择父目录。例如选择 D:\摄影工具，会安装到 D:\摄影工具\FilmCurve。已有同名目录须为空。可选创建桌面快捷方式，也可直接运行安装目录下的 FilmCurve.exe。关闭程序后运行 FilmCurve-Uninstall.exe 卸载。此版不在 Windows「已安装的应用」中登记。
 
-**[下载 FilmCurve 0.40.0 · Windows x64 免安装公测版](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip)**　[版本说明与校验](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)
+**[下载 FilmCurve 0.72.0 · Windows x64 免安装公测版](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.72.0/FilmCurve-0.72.0-Windows-x64.zip)**　[版本说明与校验](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.72.0)
 
 完整解压到新文件夹，保留 _internal，双击 FilmCurve.exe。打开「接触印样」，勾选「评分后下一张」即可连续选片。仓库的 Source code 压缩包不含程序。
 
 ![工作台中原图与 Kodachrome 64 模拟的分割对照](assets/studio.png)
+
+[0.72 摄影师试用指南](CHANGELOG.md) · 欢迎用逆光、夜景 RAW 和细密纹理测试镜头校正、暗部彩噪抑制与分层光晕。
 
 ## 先看色彩，再选胶片
 

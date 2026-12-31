@@ -4,13 +4,13 @@
 
 ## 下载与更新
 
-下载 [目录安装版 EXE](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-FolderSetup.exe)，双击后点「浏览…」选择父目录。例如选择 D:\摄影工具，会安装到 D:\摄影工具\FilmCurve。已有同名目录须为空。可选创建桌面快捷方式，也可直接运行安装目录下的 FilmCurve.exe。关闭程序后运行 FilmCurve-Uninstall.exe 卸载。此版不在 Windows「已安装的应用」中登记。
+下载 [目录安装版 EXE](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.72.0/FilmCurve-0.72.0-FolderSetup.exe)，双击后点「浏览…」选择父目录。例如选择 D:\摄影工具，会安装到 D:\摄影工具\FilmCurve。已有同名目录须为空。可选创建桌面快捷方式，也可直接运行安装目录下的 FilmCurve.exe。关闭程序后运行 FilmCurve-Uninstall.exe 卸载。此版不在 Windows「已安装的应用」中登记。
 
 校验 EXE 时，用 Get-FileHash 核对同名 .sha256 文件。
 
-也可下载 [Windows x64 免安装包](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.40.0/FilmCurve-0.40.0-Windows-x64.zip) 和[同版 SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.40.0)。在下载目录用 PowerShell 核对校验值，若不一致请重新下载。
+也可下载 [Windows x64 免安装包](https://github.com/ssmaki48-afk/FilmCurve-/releases/download/v0.72.0/FilmCurve-0.72.0-Windows-x64.zip) 和[同版 SHA256SUMS.txt](https://github.com/ssmaki48-afk/FilmCurve-/releases/tag/v0.72.0)。在下载目录用 PowerShell 核对校验值，若不一致请重新下载。
 
-    Get-FileHash -Algorithm SHA256 .\FilmCurve-0.40.0-Windows-x64.zip
+    Get-FileHash -Algorithm SHA256 .\FilmCurve-0.72.0-Windows-x64.zip
 
 关闭旧版，完整解压到新文件夹，双击 FilmCurve.exe，保留同目录的 _internal。请先导出重要作品，避免用旧版恢复新记录。
 
@@ -60,3 +60,13 @@
 - 自定义。手动选择白平衡、NEF 机内参考与 Z8 紫边抑制。指定的白平衡或 NEF 参考不可用时会报错。
 
 按 Y 并排联动，F11 全屏，Esc 返回。在视图菜单设置快捷键和面板。Ctrl + Shift + I 多选导入，用 Ctrl 或 Shift 在胶卷当前页多选，同步所选或按当前参数导出。
+
+## 请用三张自己的照片试试
+
+1. 逆光树枝或窗框。打开「调色 → 裁切与校正」，用网格观察畸变，在 100% 下比较红蓝色边。镜头手动参数默认关闭。
+2. 夜景 RAW。进入「设置 → RAW 显影偏好 → 自定义显影」，分别启用高光保护和暗部彩噪抑制，每次重新打开照片。观察灯牌、暗部纹理和肤色。彩噪抑制使用传统算法，完全过曝的细节无法保证恢复。
+3. 同一张照片切换胶片，在「质感」中先开启颗粒和光晕，再试颗粒聚集 55、分层光晕 70。胶片与光谱效果仍属研究性模拟，尚未完成系统实拍标定。
+
+相较 0.40，新增光谱研究、RAW 显影与镜头校正工具，并改进了连续选片、滑块预览和批量 PNG 导出。部分处理支持 OpenCL，首次使用有加载开销，兼容性因驱动而异。批量 PNG 文件可能略大。此次只在开发机完成验证，欢迎跨机反馈。
+
+[提交反馈](https://github.com/ssmaki48-afk/FilmCurve-/issues) 时请附相机、镜头、格式与压缩方式、显卡、操作步骤，以及预览和导出是否一致。请勿公开含隐私的原片。

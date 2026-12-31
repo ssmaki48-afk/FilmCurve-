@@ -2,6 +2,24 @@
 
 以下为本地开发里程碑。版本号不代表已公开提供下载。
 
+## FilmCurve 0.72.0 · 摄影师公测
+
+Windows x64。第一次试用建议下载 **FilmCurve-0.72.0-Windows-x64.zip**，完整解压到新目录，保留 _internal，运行 FilmCurve.exe。想选择安装目录可下载 **FilmCurve-0.72.0-FolderSetup.exe**，卸载运行安装目录里的 FilmCurve-Uninstall.exe。目录安装版不登记到 Windows 已安装应用。GitHub 自动生成的 Source code 压缩包不含程序。
+
+关闭旧版，另选空目录。先导出重要作品并备份预设，新旧版可能共用本地设置和最近记录。安装程序未签名，请核对 SHA256SUMS.txt。无需同时下载两个版本。
+
+### 请用三张自己的照片试试
+
+1. 逆光树枝或窗框。打开「调色 → 裁切与校正」，用网格观察畸变，在 100% 下比较红蓝色边。镜头手动参数默认关闭。
+2. 夜景 RAW。进入「设置 → RAW 显影偏好 → 自定义显影」，分别启用高光保护和暗部彩噪抑制，每次重新打开照片。观察灯牌、暗部纹理和肤色。彩噪抑制使用传统算法，完全过曝的细节无法保证恢复。
+3. 同一张照片切换胶片，在「质感」中先开启颗粒和光晕，再试颗粒聚集 55、分层光晕 70。胶片与光谱效果仍属研究性模拟，尚未完成系统实拍标定。
+
+相较 0.40，新增光谱研究、RAW 显影与镜头校正工具，并改进了连续选片、滑块预览和批量 PNG 导出。部分处理支持 OpenCL，首次使用有加载开销，兼容性因驱动而异。批量 PNG 文件可能略大。此次只在开发机完成验证，欢迎跨机反馈。
+
+[提交反馈](https://github.com/ssmaki48-afk/FilmCurve-/issues) 时请附相机、镜头、格式与压缩方式、显卡、操作步骤，以及预览和导出是否一致。请勿公开含隐私的原片。
+
+[使用指南](https://github.com/ssmaki48-afk/FilmCurve-/blob/main/docs/guide.md) · [使用许可](https://github.com/ssmaki48-afk/FilmCurve-/blob/main/LICENSE.txt)
+
 ## 0.40.0 公测 · Windows x64
 
 - 新增可自选目录的 EXE 安装版。免安装 ZIP 仍可下载。
