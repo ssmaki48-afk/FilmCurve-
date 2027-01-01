@@ -2,7 +2,7 @@
 
 # FilmCurve
 
-**FilmCurve community · QQ group 114011267**　Search for this group number in QQ to share photos, compare film recipes and report issues.
+**FilmCurve community · QQ group 1140110267**　Search for this group number in QQ to share photos, compare film recipes and report issues.
 
 [官网 / Website](https://ssmaki48-afk.github.io/FilmCurve-/) · [Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) · [Issues](https://github.com/ssmaki48-afk/FilmCurve-/issues) · [AI Skill](skill/)
 
