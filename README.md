@@ -2,6 +2,8 @@
 
 # FilmCurve
 
+**FilmCurve 摄影交流群 · QQ 群 114011267**　欢迎分享作品、交流胶片配方和反馈问题。请在 QQ 搜群时输入群号。
+
 [官网 / Website](https://ssmaki48-afk.github.io/FilmCurve-/) · [Releases](https://github.com/ssmaki48-afk/FilmCurve-/releases) · [Issues](https://github.com/ssmaki48-afk/FilmCurve-/issues) · [AI Skill](skill/)
 
 [English](README_EN.md) · [使用指南](docs/guide.md) · [胶片目录](docs/films.md) · [常见问题](docs/faq.md) · [商用申请](docs/commercial.md)
